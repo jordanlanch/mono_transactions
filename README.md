@@ -1,6 +1,6 @@
 # TransactionsMono
 
-> **Canonical remote**: `http://100.109.222.14:3005/jordan/mono_transactions.git` — self-hosted Gitea on the `homelab-dell` node (tailnet only).
+> **Canonical remote**: `http://100.109.222.14:3005/jordan/mono_transactions.git` — self-hosted Gitea on the `homelab-dell` node (tailnet only). Historical origin: `github.com/jordanlanch/mono_transactions`.
 
 To start your Phoenix server:
 
